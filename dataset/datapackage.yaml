@@ -31,8 +31,7 @@ resources:
           type: string
         - name: quantidade_ocorrencias
           type: integer
-    title: Insira um título humanamente legível para este recurso.
-    description: Insira a descrição/explicação detalhada deste recurso.
+    title: Atendimento Pré-Hospitalar: 2018 a 2022
   - path: data/atendimento_pre_hospitalar_2023_2026.csv
     name: atendimento_pre_hospitalar_2023_2026
     profile: tabular-data-resource
@@ -62,6 +61,5 @@ resources:
           type: string
         - name: quantidade_ocorrencias
           type: integer
-    title: Insira um título humanamente legível para este recurso.
-    description: Insira a descrição/explicação detalhada deste recurso.
+    title: Atendimento Pré-Hospitalar: 2023 a 2026
 title: Atendimento Pré-Hospitalar
