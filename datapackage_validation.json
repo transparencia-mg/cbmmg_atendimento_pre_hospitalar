@@ -1,11 +1,10 @@
 {
   "version": "4.16.6",
-  "time": 4.493,
+  "time": 5.793,
   "errors": [],
   "tasks": [
     {
       "resource": {
-        "description": "Insira a descrição/explicação detalhada deste recurso.",
         "dialect": {
           "delimiter": ";"
         },
@@ -56,7 +55,6 @@
           ]
         },
         "scheme": "file",
-        "title": "Insira um título humanamente legível para este recurso.",
         "stats": {
           "hash": "d7cc1fd5fea86c60109ff126a3105382",
           "bytes": 31900763,
@@ -64,7 +62,7 @@
           "rows": 303590
         }
       },
-      "time": 4.484,
+      "time": 5.782,
       "scope": [
         "hash-count-error",
         "byte-count-error",
