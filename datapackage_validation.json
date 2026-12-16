@@ -1,19 +1,20 @@
 {
   "version": "4.16.6",
-  "time": 4.936,
+  "time": 5.301,
   "errors": [],
   "tasks": [
     {
       "resource": {
+        "path": "data/atendimento_pre_hospitalar_2018_2022.csv",
+        "name": "atendimento_pre_hospitalar_2018_2022",
+        "profile": "tabular-data-resource",
+        "scheme": "file",
+        "format": "csv",
+        "hashing": "md5",
+        "encoding": "utf-8-sig",
         "dialect": {
           "delimiter": ";"
         },
-        "encoding": "utf-8-sig",
-        "format": "csv",
-        "hashing": "md5",
-        "name": "atendimento_pre_hospitalar",
-        "path": "data/atendimento_pre_hospitalar.csv",
-        "profile": "tabular-data-resource",
         "schema": {
           "fields": [
             {
@@ -54,16 +55,105 @@
             }
           ]
         },
-        "scheme": "file",
-        "title": "Atendimento Pré-Hospitalar",
+        "title": "Insira um título humanamente legível para este recurso.",
+        "description": "Insira a descrição/explicação detalhada deste recurso.",
         "stats": {
-          "hash": "d7cc1fd5fea86c60109ff126a3105382",
-          "bytes": 31900763,
+          "hash": "3b11279a2b957402c56044992c4a8725",
+          "bytes": 18351508,
           "fields": 9,
-          "rows": 303590
+          "rows": 174678
         }
       },
-      "time": 4.927,
+      "time": 3.043,
+      "scope": [
+        "hash-count-error",
+        "byte-count-error",
+        "field-count-error",
+        "row-count-error",
+        "blank-header",
+        "extra-label",
+        "missing-label",
+        "blank-label",
+        "duplicate-label",
+        "incorrect-label",
+        "blank-row",
+        "primary-key-error",
+        "foreign-key-error",
+        "extra-cell",
+        "missing-cell",
+        "type-error",
+        "constraint-error",
+        "unique-error"
+      ],
+      "partial": false,
+      "errors": [],
+      "stats": {
+        "errors": 0
+      },
+      "valid": true
+    },
+    {
+      "resource": {
+        "path": "data/atendimento_pre_hospitalar_2023_2026.csv",
+        "name": "atendimento_pre_hospitalar_2023_2026",
+        "profile": "tabular-data-resource",
+        "scheme": "file",
+        "format": "csv",
+        "hashing": "md5",
+        "encoding": "utf-8-sig",
+        "dialect": {
+          "delimiter": ";"
+        },
+        "schema": {
+          "fields": [
+            {
+              "name": "ano",
+              "type": "integer"
+            },
+            {
+              "name": "mes",
+              "type": "integer"
+            },
+            {
+              "name": "natureza_codigo",
+              "type": "string"
+            },
+            {
+              "name": "natureza_descricao",
+              "type": "string"
+            },
+            {
+              "name": "cdmunicipioibge6",
+              "type": "string"
+            },
+            {
+              "name": "dsmunicipiouf",
+              "type": "string"
+            },
+            {
+              "name": "rmbh",
+              "type": "string"
+            },
+            {
+              "name": "nome_unidade",
+              "type": "string"
+            },
+            {
+              "name": "quantidade_ocorrencias",
+              "type": "integer"
+            }
+          ]
+        },
+        "title": "Insira um título humanamente legível para este recurso.",
+        "description": "Insira a descrição/explicação detalhada deste recurso.",
+        "stats": {
+          "hash": "40a39daa3da7d1c23e8f6365227caf03",
+          "bytes": 13291549,
+          "fields": 9,
+          "rows": 128912
+        }
+      },
+      "time": 2.241,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -94,7 +184,7 @@
   ],
   "stats": {
     "errors": 0,
-    "tasks": 1
+    "tasks": 2
   },
   "valid": true
 }
