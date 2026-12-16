@@ -4,15 +4,16 @@
   "profile": "data-package",
   "resources": [
     {
+      "path": "data/atendimento_pre_hospitalar_2018_2022.csv",
+      "name": "atendimento_pre_hospitalar_2018_2022",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8-sig",
       "dialect": {
         "delimiter": ";"
       },
-      "encoding": "utf-8-sig",
-      "format": "csv",
-      "hashing": "md5",
-      "name": "atendimento_pre_hospitalar",
-      "path": "data/atendimento_pre_hospitalar.csv",
-      "profile": "tabular-data-resource",
       "schema": {
         "fields": [
           {
@@ -53,8 +54,62 @@
           }
         ]
       },
+      "title": "Insira um título humanamente legível para este recurso.",
+      "description": "Insira a descrição/explicação detalhada deste recurso."
+    },
+    {
+      "path": "data/atendimento_pre_hospitalar_2023_2026.csv",
+      "name": "atendimento_pre_hospitalar_2023_2026",
+      "profile": "tabular-data-resource",
       "scheme": "file",
-      "title": "Atendimento Pré-Hospitalar"
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8-sig",
+      "dialect": {
+        "delimiter": ";"
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "ano",
+            "type": "integer"
+          },
+          {
+            "name": "mes",
+            "type": "integer"
+          },
+          {
+            "name": "natureza_codigo",
+            "type": "string"
+          },
+          {
+            "name": "natureza_descricao",
+            "type": "string"
+          },
+          {
+            "name": "cdmunicipioibge6",
+            "type": "string"
+          },
+          {
+            "name": "dsmunicipiouf",
+            "type": "string"
+          },
+          {
+            "name": "rmbh",
+            "type": "string"
+          },
+          {
+            "name": "nome_unidade",
+            "type": "string"
+          },
+          {
+            "name": "quantidade_ocorrencias",
+            "type": "integer"
+          }
+        ]
+      },
+      "title": "Insira um título humanamente legível para este recurso.",
+      "description": "Insira a descrição/explicação detalhada deste recurso."
     }
   ],
   "title": "Atendimento Pré-Hospitalar"
