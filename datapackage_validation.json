@@ -1,0 +1,101 @@
+{
+  "version": "4.16.6",
+  "time": 4.493,
+  "errors": [],
+  "tasks": [
+    {
+      "resource": {
+        "description": "Insira a descrição/explicação detalhada deste recurso.",
+        "dialect": {
+          "delimiter": ";"
+        },
+        "encoding": "utf-8-sig",
+        "format": "csv",
+        "hashing": "md5",
+        "name": "atendimento_pre_hospitalar",
+        "path": "data/atendimento_pre_hospitalar.csv",
+        "profile": "tabular-data-resource",
+        "schema": {
+          "fields": [
+            {
+              "name": "ano",
+              "type": "integer"
+            },
+            {
+              "name": "mes",
+              "type": "integer"
+            },
+            {
+              "name": "natureza_codigo",
+              "type": "string"
+            },
+            {
+              "name": "natureza_descricao",
+              "type": "string"
+            },
+            {
+              "name": "cdmunicipioibge6",
+              "type": "string"
+            },
+            {
+              "name": "dsmunicipiouf",
+              "type": "string"
+            },
+            {
+              "name": "rmbh",
+              "type": "string"
+            },
+            {
+              "name": "nome_unidade",
+              "type": "string"
+            },
+            {
+              "name": "quantidade_ocorrencias",
+              "type": "integer"
+            }
+          ]
+        },
+        "scheme": "file",
+        "title": "Insira um título humanamente legível para este recurso.",
+        "stats": {
+          "hash": "d7cc1fd5fea86c60109ff126a3105382",
+          "bytes": 31900763,
+          "fields": 9,
+          "rows": 303590
+        }
+      },
+      "time": 4.484,
+      "scope": [
+        "hash-count-error",
+        "byte-count-error",
+        "field-count-error",
+        "row-count-error",
+        "blank-header",
+        "extra-label",
+        "missing-label",
+        "blank-label",
+        "duplicate-label",
+        "incorrect-label",
+        "blank-row",
+        "primary-key-error",
+        "foreign-key-error",
+        "extra-cell",
+        "missing-cell",
+        "type-error",
+        "constraint-error",
+        "unique-error"
+      ],
+      "partial": false,
+      "errors": [],
+      "stats": {
+        "errors": 0
+      },
+      "valid": true
+    }
+  ],
+  "stats": {
+    "errors": 0,
+    "tasks": 1
+  },
+  "valid": true
+}
